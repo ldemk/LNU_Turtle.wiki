@@ -1,1 +1,9 @@
-Usefull tips for 3D objects modelling
+# Classification of 3D modelling software
+
+```mermaid
+graph LR
+A[Hard edge] -->B(Round edge)
+    B --> C{Decision}
+    C -->|One| D[Result one]
+    C -->|Two| E[Result two]
+​```
